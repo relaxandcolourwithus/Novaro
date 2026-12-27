@@ -1,0 +1,29 @@
+# Novaro: Werkzeug für Blockwelt-Videos (@novaro446)
+
+Kurze, lustige 3D-Geschichten auf **Englisch** (1080x1920, 20–30 s). Hauptfigur ist **Bonk** (türkis, lila Pulli, Verkehrshütchen).
+Zielgruppe: Roblox-Fans ab 13, Inhalte familienfreundlich.
+
+## Ablauf
+1. `sh tool/setup.sh` (einmal pro Sitzung)
+2. `tool/episodes/<name>/script.json` und `shots.js` anlegen. Vorlage: `episodes/red_button_1` (weitere Szenen: `scenes.js`, `episodes/first_five/script.json`)
+3. `python3 tool/build.py <name> audio` erzeugt Stimme, Musik, Töne, Zeitplan
+4. `python3 tool/build.py <name> stills .45,.93` erzeugt `tool/work/<name>.jpg`: ANSEHEN und Fehler beheben (Gesichter verdeckt? abgeschnitten? Untertitel lesbar?). Einzelne Zeilen: drittes Argument `0,4`
+5. `python3 tool/build.py <name> video` erzeugt `tool/work/<name>.mp4` (ca. 4–6 Minuten; länger als 10 Minuten im Hintergrund laufen lassen)
+6. Nach `videos/JJJJ-MM-TT-1-<name>.mp4` kopieren (1 morgens, 2 mittags, 3 abends)
+
+## Aufbau einer Folge
+- `script.json`: `title` (2 Zeilen), `badge` ("PART 1/3", nur Serien), `outro` (2 Zeilen Ankündigung, nur Serien), `bpm`, `key`, `lines`. Schlüssel = Name der Folge.
+- Zeile: `t` Text, `pause` danach (s), `sfx` [[Ton, Position 0–1 in der Szene]], optional `split` + `v2` für eine zweite Stimme (`mayor`, `grandma`). Töne: siehe `S` in `audio.py`. Zahlen ausschreiben.
+- `shots.js`: `export default {<name>: [Szene, ...]}`, genau eine Szene pro Zeile. Szene = `g => { aufbauen; return (p,t,A) => {...} }`; p 0–1, t Sekunden. Kein Zustand zwischen Bildern, keine Zufallszahlen außer `rnd(i)`.
+- `A.cam(x,y,z, zielx,ziely,zielz, fov)`, `A.label(text,x,y,größe,farbe,drehung,skala)`, `A.shake`, `A.speak(wer)`, `A.sky/sunI/hemi`.
+- Bildbreite bei Abstand 11 etwa 4,5 Einheiten: Figuren bei x ±1,2, Kamera 10–13 weg.
+- Untertitel liegen bei y 1395, Titel oben bis 470, Serien-Abzeichen bei 215. Gesichter dort frei halten.
+
+## Regeln für gute Folgen
+- Erster Satz ist sofort die verrückte Prämisse. 10–12 Szenen, jede mit genau einer klaren Aktion, die den Satz zeigt.
+- Drei Steigerungen, eine Wendung, ein richtiges Ende. Lustig, nicht hektisch: keine Reizüberflutung, kein Blitzen/Stroboskop, keine plötzlich lauten Töne, kein Horror.
+- Eigene Figuren und Welten. Keine fremden Figuren, Logos, Musik oder nachgebauten Spiele. Keine Robux-Versprechen, keine Kaufaufrufe, nichts Gefährliches zum Nachmachen.
+- Neue nützliche Bausteine in `lib.js` ergänzen, bestehende nicht verändern.
+
+## Schon gemacht
+no jumping town · steal one egg · noob vs pro house · 100 trees · floor is lava · red button (Serie, siehe series.md)
