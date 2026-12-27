@@ -1,6 +1,8 @@
 # Postplan (Europe/Berlin)
 Zeiten: morgens 7:40, mittags 12:40, abends 18:40 (immer Serie)
 
+**Lauf am 27.12.2026:** Der 28.12. ist komplett gebaut und wird aus einem anderen Chat gepostet. An diesem Abend nichts bauen, nichts anbieten, nichts posten; nur kurz melden, dass für den 28.12. alles steht. Regulärer Start: Lauf am 28.12. für den 29.12.
+
 | Datum | Zeit | Datei | Beschreibung | Status |
 |---|---|---|---|---|
 | 2026-12-27 | sofort | videos/1_no_jumping.mp4 | Wait for the new mayor 🐸 #roblox #inthistown #animation | gepostet |
