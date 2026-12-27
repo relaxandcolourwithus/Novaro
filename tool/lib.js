@@ -37,7 +37,7 @@ function faceTex(n){return ctex('face_'+n,256,256,(c)=>{c.lineCap='round';c.line
  if(n=='sad'){E2();line(52,66,98,52);line(204,66,158,52);line(90,204,128,164,166,204)}
  if(n=='mad'){E2();line(48,56,102,76);line(208,56,154,76);line(90,196,128,172,166,196)}
  if(n=='laugh'){blush();line(52,115,78,78,104,115);line(152,115,178,78,204,115);c.beginPath();c.arc(128,158,46,0,Math.PI);c.fill();c.fillStyle='#ff6b7d';c.beginPath();c.ellipse(128,190,26,13,0,0,7);c.fill()}
- if(n=='cool'){c.beginPath();c.roundRect(28,72,92,56,16);c.roundRect(136,72,92,56,16);c.fill();line(28,82,228,82);c.fillStyle='rgba(255,255,255,.5)';c.fillRect(44,86,14,28);c.fillRect(152,86,14,28);c.fillStyle='#1d1b2e';line(104,186,140,198,164,174)}
+ if(n=='cool'||n=='cooltalk'){c.beginPath();c.roundRect(28,72,92,56,16);c.roundRect(136,72,92,56,16);c.fill();line(28,82,228,82);c.fillStyle='rgba(255,255,255,.5)';c.fillRect(44,86,14,28);c.fillRect(152,86,14,28);c.fillStyle='#1d1b2e';if(n=='cool')line(104,186,140,198,164,174);else mouth(30,22)}
  if(n=='sleep'){line(56,100,78,118,100,100);line(156,100,178,118,200,100);mouth(12,9)}
 })}
 export function faceOn(g,w,x,y,z){const m=plane(g,w,w,faceTex('smile'),x,y,z);let cur='smile';m.set=n=>{if(n!==cur){m.material.map=faceTex(n);cur=n}};return m}

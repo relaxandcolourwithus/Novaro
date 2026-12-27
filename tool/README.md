@@ -13,11 +13,15 @@ Zielgruppe: Roblox-Fans ab 13, Inhalte familienfreundlich.
 
 ## Aufbau einer Folge
 - `script.json`: `title` (2 Zeilen), `badge` ("PART 1/3", nur Serien), `outro` (2 Zeilen Ankündigung, nur Serien), `bpm`, `key`, `lines`. Schlüssel = Name der Folge.
-- Zeile: `t` Text, `pause` danach (s), `sfx` [[Ton, Position 0–1 in der Szene]], optional `split` + `v2` für eine zweite Stimme (`mayor`, `grandma`). Töne: siehe `S` in `audio.py`. Zahlen ausschreiben.
+- Zeile: `t` Text, `pause` danach (s), `sfx` [[Ton, Position 0–1 in der Szene]], für mehrere Sprecher statt `t` besser `segs`: [[Figur, Satz], ...]. Töne: siehe `S` in `audio.py`. Zahlen ausschreiben.
 - `shots.js`: `export default {<name>: [Szene, ...]}`, genau eine Szene pro Zeile. Szene = `g => { aufbauen; return (p,t,A) => {...} }`; p 0–1, t Sekunden. Kein Zustand zwischen Bildern, keine Zufallszahlen außer `rnd(i)`.
 - `A.cam(x,y,z, zielx,ziely,zielz, fov)`, `A.label(text,x,y,größe,farbe,drehung,skala)`, `A.shake`, `A.speak(wer)`, `A.sky/sunI/hemi`.
 - Bildbreite bei Abstand 11 etwa 4,5 Einheiten: Figuren bei x ±1,2, Kamera 10–13 weg.
 - Untertitel liegen bei y 1395, Titel oben bis 470, Serien-Abzeichen bei 215. Gesichter dort frei halten.
+
+## Stimmen (vom Nutzer ausgesucht, feste Besetzung in `V` in audio.py)
+Bonk = Puck, Erzähler (`narrator`) und Bäcker = Michael, Pro = Fenrir, Bürgermeisterin = Bella, Oma und Huhn (`hen`) = Heart, Frosch = Fable, Blau = Michael, Pink und Kinderfiguren (`kid`) = Bella, Grün = Fable.
+Der Nutzer will abwechselnde Stimmen: In jeder Folge mindestens 2 bis 3 kurze Sätze von anderen Figuren, passend im Bild. Mund bewegen: `q.face(A.speak('pro')?'talk':'smile')`. `A.seg(k)` ist wahr, sobald Satz k der Zeile beginnt. Neue Figuren in `V` ergänzen und hier eintragen.
 
 ## Regeln für gute Folgen
 - Erster Satz ist sofort die verrückte Prämisse. 10–12 Szenen, jede mit genau einer klaren Aktion, die den Satz zeigt.

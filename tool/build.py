@@ -4,14 +4,16 @@ from playwright.sync_api import sync_playwright
 HERE=os.path.dirname(os.path.abspath(__file__));os.chdir(HERE);EP,CMD=sys.argv[1:3]
 if CMD=='audio':sys.exit(subprocess.call([sys.executable,'audio.py',EP]))
 TM=json.load(open(f'work/{EP}.timing.json'))
-open('work/entry.js','w').write(f"import '../main.js';import S from '../episodes/{EP}/shots.js';window.VID=S;" if EP!='first_five' else "import '../main.js';import {FIRST} from '../scenes.js';window.VID=FIRST;")
-subprocess.check_call(['npx','esbuild','work/entry.js','--bundle','--minify','--log-level=error',f'--outfile=work/{EP}.js'])
+open(f'work/{EP}.entry.js','w').write(f"import '../main.js';import S from '../episodes/{EP}/shots.js';window.VID=S;" if EP!='first_five' else "import '../main.js';import {FIRST} from '../scenes.js';window.VID=FIRST;")
+subprocess.check_call(['npx','esbuild',f'work/{EP}.entry.js','--bundle','--minify','--log-level=error',f'--outfile=work/{EP}.js'])
 F=base64.b64encode(open('font.woff2','rb').read()).decode()
 open(f'work/{EP}.html','w').write(f"<meta charset=utf8><style>@font-face{{font-family:LG;src:url(data:font/woff2;base64,{F})}}body{{margin:0}}</style><script src={EP}.js></script>")
 A=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=A) if os.path.exists('/usr/bin/google-chrome') else p.chromium.launch(args=A)
+    ONLY=os.environ.get('NUR')
     for v in TM:
+        if ONLY and v not in ONLY.split(','):continue
         g=b.new_page();g.on('pageerror',lambda e:print('FEHLER',e));g.goto(f'file://{HERE}/work/{EP}.html');g.evaluate('t=>init(t)',TM)
         J="([v,t])=>frame(v,t)"
         if CMD=='stills':

@@ -1,12 +1,201 @@
-{"red_button_1":{"title":["DO NOT PRESS","THE RED BUTTON"],"badge":"PART 1/3","outro":["PART 2","TOMORROW EVENING"],"bpm":116,"key":4,"lines":[
- {"t":"There is a red button in my town.","pause":0.25,"sfx":[["ding",0.4]]},
- {"t":"Nobody knows what it does.","pause":0.25,"sfx":[["pop",0.2],["pop",0.4],["pop",0.6]]},
- {"t":"The mayor said: do not press it.","pause":0.35,"split":["The mayor said:","Do not press it."],"v2":"mayor","sfx":[]},
- {"t":"The baker built a fence. Grandma built a bigger fence.","pause":0.35,"sfx":[["thud",0.25],["thud",0.72]]},
- {"t":"I only wanted to look at it.","pause":0.3,"sfx":[["step",0.2],["step",0.4],["step",0.6]]},
- {"t":"Then a tiny chick sat on my nose.","pause":0.3,"sfx":[["cheep",0.35],["cheep",0.7]]},
- {"t":"And I sneezed.","pause":1.3,"sfx":[["sneeze",0.35],["click",0.78]]},
- {"t":"Nothing happened. So everybody went home.","pause":0.3,"sfx":[["tick",0.2],["tick",0.3]]},
- {"t":"But that night, the frog came to say hello.","pause":0.4,"sfx":[["thud",0.2],["thud",0.45],["thud",0.7]]},
- {"t":"He was a little bit bigger.","pause":0.9,"sfx":[["thud",0.12],["croak",0.6]]},
- {"t":"How big can a frog get? Part two, tomorrow!","pause":0.9,"sfx":[["croak",0.1],["tada",0.5]]}]}}
+{
+ "red_button_1": {
+  "title": [
+   "DO NOT PRESS",
+   "THE RED BUTTON"
+  ],
+  "badge": "PART 1/3",
+  "outro": [
+   "PART 2",
+   "TOMORROW EVENING"
+  ],
+  "bpm": 116,
+  "key": 4,
+  "lines": [
+   {
+    "t": "There is a red button in my town.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "ding",
+      0.4
+     ]
+    ]
+   },
+   {
+    "t": "Nobody knows what it does.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ],
+     [
+      "pop",
+      0.4
+     ],
+     [
+      "pop",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "The mayor said: do not press it.",
+    "pause": 0.35,
+    "split": [
+     "The mayor said:",
+     "Do not press it."
+    ],
+    "v2": "mayor",
+    "sfx": []
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "thud",
+      0.2
+     ],
+     [
+      "thud",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "The baker built a fence."
+     ],
+     [
+      "baker",
+      "Perfect."
+     ],
+     [
+      "bonk",
+      "Grandma built a bigger fence."
+     ],
+     [
+      "grandma",
+      "Better."
+     ]
+    ]
+   },
+   {
+    "t": "I only wanted to look at it.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "step",
+      0.2
+     ],
+     [
+      "step",
+      0.4
+     ],
+     [
+      "step",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "Then a tiny chick sat on my nose.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "cheep",
+      0.35
+     ],
+     [
+      "cheep",
+      0.7
+     ]
+    ]
+   },
+   {
+    "t": "And I sneezed.",
+    "pause": 1.3,
+    "sfx": [
+     [
+      "sneeze",
+      0.35
+     ],
+     [
+      "click",
+      0.78
+     ]
+    ]
+   },
+   {
+    "t": "Nothing happened. So everybody went home.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "tick",
+      0.2
+     ],
+     [
+      "tick",
+      0.3
+     ]
+    ]
+   },
+   {
+    "t": "But that night, the frog came to say hello.",
+    "pause": 0.4,
+    "sfx": [
+     [
+      "thud",
+      0.2
+     ],
+     [
+      "thud",
+      0.45
+     ],
+     [
+      "thud",
+      0.7
+     ]
+    ]
+   },
+   {
+    "pause": 1.0,
+    "sfx": [
+     [
+      "thud",
+      0.12
+     ],
+     [
+      "croak",
+      0.78
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "He was a little bit bigger."
+     ],
+     [
+      "frog",
+      "Hello!"
+     ]
+    ]
+   },
+   {
+    "t": "How big can a frog get? Part two, tomorrow!",
+    "pause": 0.9,
+    "sfx": [
+     [
+      "croak",
+      0.1
+     ],
+     [
+      "tada",
+      0.5
+     ]
+    ]
+   }
+  ]
+ }
+}

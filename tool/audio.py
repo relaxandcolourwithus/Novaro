@@ -1,10 +1,11 @@
 import sys,json,numpy as np,sherpa_onnx,glob,soundfile as sf,os
 SR=44100
 HERE=os.path.dirname(os.path.abspath(__file__));os.chdir(HERE);EP=sys.argv[1];os.makedirs('work',exist_ok=True)
-d=glob.glob('tts/kokoro*/')[0]
-m=glob.glob(d+'model*.onnx')[0]
-tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=m,voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data'),num_threads=2)))
-V={'bonk':(6,1.02,1.13),'mayor':(7,1.0,1.08),'grandma':(8,0.95,0.97)}
+d='tts/kokoro-multi-lang-v1_0/'
+tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'model.onnx',voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',lexicon=d+'lexicon-us-en.txt'),num_threads=2)))
+PUCK,FENRIR,MICHAEL,HEART,BELLA,FABLE=18,14,16,3,2,25
+# Figur: (Stimme, Tempo, Tonhoehe). Feste Besetzung, nicht wechseln.
+V={'bonk':(PUCK,1.02,1),'narrator':(MICHAEL,1.05,1),'pro':(FENRIR,1.0,1),'baker':(MICHAEL,1.0,1),'blue':(MICHAEL,1.05,1.04),'green':(FABLE,1.12,1.03),'mayor':(BELLA,1.0,1),'pink':(BELLA,1.05,1.05),'grandma':(HEART,.88,.95),'hen':(HEART,.95,1),'kid':(BELLA,1.0,1.14),'frog':(FABLE,.95,.84)}
 def say(t,v):
     sid,sp,pitch=V[v]; a=tts.generate(t,sid=sid,speed=sp); x=np.array(a.samples,dtype=np.float32)
     n=int(len(x)*SR/a.sample_rate/pitch); x=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x)
@@ -64,9 +65,9 @@ J=json.load(open(f'episodes/{EP}/script.json'));out={}
 for vi,(k,v) in enumerate(J.items()):
     cur=.12;voc=[];sfx=[];lines=[]
     for l in v['lines']:
-        parts=l.get('split',[l['t']]);s=cur;segs=[]
-        for i,p in enumerate(parts):
-            x=say(p,l['v2'] if i else 'bonk');segs.append(dict(t=p,s=cur,e=cur+len(x)/SR,who=l['v2'] if i else 'bonk'));voc.append((cur,x));cur+=len(x)/SR+(.18 if i<len(parts)-1 else 0)
+        parts=l.get('segs') or [['bonk' if n==0 else l['v2'],x] for n,x in enumerate(l.get('split',[l['t']]))];s=cur;segs=[]
+        for i,(w,p) in enumerate(parts):
+            x=say(p,w);segs.append(dict(t=p,s=cur,e=cur+len(x)/SR,who=w));voc.append((cur,x));cur+=len(x)/SR+(.18 if i<len(parts)-1 else 0)
         cur+=l['pause'];lines.append(dict(s=s if lines else 0,e=cur,segs=segs))
         a=lines[-1]
         for n,p in l['sfx']:sfx.append((a['s']+p*(a['e']-a['s']),S[n]))

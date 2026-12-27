@@ -1,60 +1,797 @@
 {
-"1_no_jumping":{"title":["IN THIS TOWN","NO JUMPING"],"bpm":124,"key":0,"lines":[
- {"t":"In this town, nobody is allowed to jump.","pause":0.25,"sfx":[]},
- {"t":"Not the baker. Not the dog.","pause":0.15,"sfx":[["pop",0.02],["pop",0.52]]},
- {"t":"Not even the frog.","pause":0.45,"sfx":[["sad",0.6]]},
- {"t":"Then I stepped on a toy brick.","pause":0.3,"sfx":[["step",0.15],["step",0.4],["step",0.65],["crunch",0.88]]},
- {"t":"Ow!","pause":1.5,"sfx":[["boing",0.06],["land",0.86]]},
- {"t":"The whole town chased me!","pause":0.5,"sfx":[["whoosh",0.05]]},
- {"t":"Past the bakery. Over the bridge.","pause":0.1,"sfx":[["whoosh",0.02],["whoosh",0.5]]},
- {"t":"Straight into a dead end.","pause":0.5,"sfx":[["bonk",0.6]]},
- {"t":"The mayor looked at me. She looked at my shoes.","pause":0.4,"sfx":[["step",0.05],["step",0.18],["step",0.31]]},
- {"t":"And she said: teach us!","pause":0.5,"split":["And she said:","Teach us!"],"v2":"mayor","sfx":[["ding",0.45]]},
- {"t":"Now in this town, nobody is allowed to walk.","pause":0.2,"sfx":[["boing",0.05],["boing",0.35],["boing",0.65]]},
- {"t":"And the frog? The frog is mayor now.","pause":1.1,"sfx":[["tada",0.42]]}]},
-"2_just_one_egg":{"title":["I ONLY WANTED","ONE EGG"],"bpm":112,"key":5,"lines":[
- {"t":"I was only going to take one egg.","pause":0.25,"sfx":[]},
- {"t":"Step one. Be very, very quiet.","pause":0.3,"sfx":[["tick",0.2],["tick",0.4],["tick",0.6],["tick",0.8]]},
- {"t":"Step two. Grab the egg.","pause":0.35,"sfx":[["pop",0.6]]},
- {"t":"Step three. Oh no.","pause":0.7,"sfx":[["crack",0.3],["crack",0.5],["pop",0.68]]},
- {"t":"It hatched, and it thinks I'm its mom.","pause":0.35,"sfx":[["cheep",0.15],["cheep",0.8]]},
- {"t":"So did the next one. And the next one. And the next one.","pause":0.25,"sfx":[["cheep",0.2],["cheep",0.5],["cheep",0.8]]},
- {"t":"Then the big chicken woke up.","pause":0.7,"sfx":[["thud",0.3],["cluck",0.72]]},
- {"t":"I ran. The chicks ran. She ran faster.","pause":0.4,"sfx":[["whoosh",0.02],["cheep",0.35],["thud",0.6],["thud",0.72],["thud",0.84]]},
- {"t":"She caught me, looked at me,","pause":0.35,"sfx":[["thud",0.05]]},
- {"t":"and put me in the nest.","pause":0.4,"sfx":[["bonk",0.55]]},
- {"t":"So anyway, I'm an egg now.","pause":1.3,"sfx":[["tada",0.55]]}]},
-"3_noob_vs_pro":{"title":["NOOB VS PRO","BUILD A HOUSE"],"bpm":128,"key":2,"lines":[
- {"t":"Noob versus pro. Who builds the better house?","pause":0.25,"sfx":[["ding",0.05]]},
- {"t":"The pro builds a giant mansion.","pause":0.5,"sfx":[["thud",0.2],["thud",0.35],["thud",0.5],["thud",0.65],["ding",0.82]]},
- {"t":"The noob builds a box.","pause":0.6,"sfx":[["bonk",0.6]]},
- {"t":"The pro adds a pool. And a tiny pool for the pool.","pause":0.3,"sfx":[["splash",0.2],["pop",0.65]]},
- {"t":"The noob adds a door. On the roof.","pause":0.7,"sfx":[["pop",0.3],["sad",0.72]]},
- {"t":"And then comes the storm.","pause":0.6,"sfx":[["wind",0.05],["thunder",0.5]]},
- {"t":"The mansion flies away.","pause":0.6,"sfx":[["wind",0.0],["whoosh",0.4]]},
- {"t":"The box just rolls over.","pause":0.7,"sfx":[["wind",0.0],["thud",0.72]]},
- {"t":"And now the door is in the right place.","pause":0.6,"sfx":[["ding",0.65]]},
- {"t":"Noob wins.","pause":1.7,"sfx":[["tada",0.15]]}]},
-"4_100_trees":{"title":["100 TREES","= 1 MYSTERY EGG"],"bpm":118,"key":7,"lines":[
- {"t":"One hundred trees gets you one mystery egg.","pause":0.25,"sfx":[["ding",0.6]]},
- {"t":"Ten trees. Easy.","pause":0.4,"sfx":[["chop",0.1],["chop",0.35],["chop",0.6],["thud",0.8]]},
- {"t":"Fifty trees. My arms are noodles.","pause":0.4,"sfx":[["chop",0.1],["chop",0.3],["sad",0.6]]},
- {"t":"Ninety nine trees. And the last one is tiny.","pause":0.5,"sfx":[["thud",0.15],["pop",0.6]]},
- {"t":"One hundred!","pause":1.2,"sfx":[["tick",0.12],["fall",0.35],["thud",0.72]]},
- {"t":"It shakes. It cracks. It opens!","pause":0.5,"sfx":[["tick",0.1],["crack",0.4],["crack",0.55],["pop",0.78]]},
- {"t":"And inside is a tree.","pause":0.7,"sfx":[["ding",0.5]]},
- {"t":"He saw everything I did.","pause":0.8,"sfx":[["sad",0.55]]},
- {"t":"So now I plant trees. One hundred of them.","pause":0.3,"sfx":[["pop",0.15],["pop",0.35],["pop",0.55],["pop",0.75]]},
- {"t":"And he is counting.","pause":1.4,"sfx":[["tada",0.5]]}]},
-"5_floor_is_lava":{"title":["THE FLOOR","IS LAVA"],"bpm":132,"key":9,"lines":[
- {"t":"This whole town just turned into lava. Five players. One winner.","pause":0.25,"sfx":[["bubble",0.05],["ding",0.75]]},
- {"t":"Blue stood on a car. Cars melt.","pause":0.5,"sfx":[["bubble",0.5],["pop",0.88]]},
- {"t":"Pink stood on ice cream. Ice cream melts faster.","pause":0.4,"sfx":[["bubble",0.45],["pop",0.8]]},
- {"t":"Green built a tower. Too tall.","pause":0.7,"sfx":[["tick",0.1],["tick",0.2],["tick",0.3],["fall",0.6],["pop",0.92]]},
- {"t":"Now it's just me and Grandma.","pause":0.4,"sfx":[["ding",0.6]]},
- {"t":"I climbed the highest roof.","pause":0.35,"sfx":[["tick",0.15],["tick",0.3],["tick",0.45],["pop",0.7]]},
- {"t":"Grandma just walked through it.","pause":0.7,"sfx":[["step",0.3],["step",0.45],["step",0.6],["step",0.75]]},
- {"t":"She said: in my day, lava was hotter.","pause":0.5,"split":["She said:","In my day, lava was hotter."],"v2":"grandma","sfx":[]},
- {"t":"Then my roof melted.","pause":0.7,"sfx":[["bubble",0.3],["pop",0.8]]},
- {"t":"Grandma wins. Again.","pause":1.5,"sfx":[["tada",0.2]]}]}
+ "2_just_one_egg": {
+  "title": [
+   "I ONLY WANTED",
+   "ONE EGG"
+  ],
+  "bpm": 112,
+  "key": 5,
+  "lines": [
+   {
+    "t": "I was only going to take one egg.",
+    "pause": 0.25,
+    "sfx": []
+   },
+   {
+    "t": "Step one. Be very, very quiet.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "tick",
+      0.2
+     ],
+     [
+      "tick",
+      0.4
+     ],
+     [
+      "tick",
+      0.6
+     ],
+     [
+      "tick",
+      0.8
+     ]
+    ]
+   },
+   {
+    "t": "Step two. Grab the egg.",
+    "pause": 0.35,
+    "sfx": [
+     [
+      "pop",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "Step three. Oh no.",
+    "pause": 0.7,
+    "sfx": [
+     [
+      "crack",
+      0.3
+     ],
+     [
+      "crack",
+      0.5
+     ],
+     [
+      "pop",
+      0.68
+     ]
+    ]
+   },
+   {
+    "pause": 0.5,
+    "sfx": [
+     [
+      "cheep",
+      0.1
+     ],
+     [
+      "cheep",
+      0.92
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "It hatched, and it thinks I'm its mom."
+     ],
+     [
+      "kid",
+      "Mommy!"
+     ]
+    ]
+   },
+   {
+    "t": "So did the next one. And the next one. And the next one.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "cheep",
+      0.2
+     ],
+     [
+      "cheep",
+      0.5
+     ],
+     [
+      "cheep",
+      0.8
+     ]
+    ]
+   },
+   {
+    "t": "Then the big chicken woke up.",
+    "pause": 0.7,
+    "sfx": [
+     [
+      "thud",
+      0.3
+     ],
+     [
+      "cluck",
+      0.72
+     ]
+    ]
+   },
+   {
+    "t": "I ran. The chicks ran. She ran faster.",
+    "pause": 0.4,
+    "sfx": [
+     [
+      "whoosh",
+      0.02
+     ],
+     [
+      "cheep",
+      0.35
+     ],
+     [
+      "thud",
+      0.6
+     ],
+     [
+      "thud",
+      0.72
+     ],
+     [
+      "thud",
+      0.84
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "thud",
+      0.05
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "She caught me, and she said:"
+     ],
+     [
+      "hen",
+      "You look cold!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "bonk",
+      0.55
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "So she put me in the nest."
+     ]
+    ]
+   },
+   {
+    "t": "So anyway, I'm an egg now.",
+    "pause": 1.3,
+    "sfx": [
+     [
+      "tada",
+      0.55
+     ]
+    ]
+   }
+  ]
+ },
+ "3_noob_vs_pro": {
+  "title": [
+   "NOOB VS PRO",
+   "BUILD A HOUSE"
+  ],
+  "bpm": 128,
+  "key": 2,
+  "lines": [
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "ding",
+      0.05
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "Noob versus pro. Who builds the better house?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "thud",
+      0.2
+     ],
+     [
+      "thud",
+      0.35
+     ],
+     [
+      "thud",
+      0.5
+     ],
+     [
+      "thud",
+      0.65
+     ],
+     [
+      "ding",
+      0.82
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The pro builds a giant mansion."
+     ],
+     [
+      "pro",
+      "Too easy."
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "bonk",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The noob builds a box."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "splash",
+      0.2
+     ],
+     [
+      "pop",
+      0.65
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The pro adds a pool."
+     ],
+     [
+      "pro",
+      "And a tiny pool, for the pool."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ],
+     [
+      "sad",
+      0.72
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The noob adds a door. On the roof."
+     ],
+     [
+      "bonk",
+      "Nailed it!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "wind",
+      0.05
+     ],
+     [
+      "thunder",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "And then comes the storm."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "wind",
+      0.0
+     ],
+     [
+      "whoosh",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The mansion flies away."
+     ],
+     [
+      "pro",
+      "My mansion!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.7,
+    "sfx": [
+     [
+      "wind",
+      0.0
+     ],
+     [
+      "thud",
+      0.72
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "The box just rolls over."
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "ding",
+      0.65
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "And now the door is in the right place."
+     ]
+    ]
+   },
+   {
+    "pause": 1.2,
+    "sfx": [
+     [
+      "tada",
+      0.1
+     ]
+    ],
+    "segs": [
+     [
+      "narrator",
+      "Noob wins."
+     ],
+     [
+      "pro",
+      "Can I live with you?"
+     ]
+    ]
+   }
+  ]
+ },
+ "4_100_trees": {
+  "title": [
+   "100 TREES",
+   "= 1 MYSTERY EGG"
+  ],
+  "bpm": 118,
+  "key": 7,
+  "lines": [
+   {
+    "t": "One hundred trees gets you one mystery egg.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "ding",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "Ten trees. Easy.",
+    "pause": 0.4,
+    "sfx": [
+     [
+      "chop",
+      0.1
+     ],
+     [
+      "chop",
+      0.35
+     ],
+     [
+      "chop",
+      0.6
+     ],
+     [
+      "thud",
+      0.8
+     ]
+    ]
+   },
+   {
+    "t": "Fifty trees. My arms are noodles.",
+    "pause": 0.4,
+    "sfx": [
+     [
+      "chop",
+      0.1
+     ],
+     [
+      "chop",
+      0.3
+     ],
+     [
+      "sad",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "Ninety nine trees. And the last one is tiny.",
+    "pause": 0.5,
+    "sfx": [
+     [
+      "thud",
+      0.15
+     ],
+     [
+      "pop",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "One hundred!",
+    "pause": 1.2,
+    "sfx": [
+     [
+      "tick",
+      0.12
+     ],
+     [
+      "fall",
+      0.35
+     ],
+     [
+      "thud",
+      0.72
+     ]
+    ]
+   },
+   {
+    "t": "It shakes. It cracks. It opens!",
+    "pause": 0.5,
+    "sfx": [
+     [
+      "tick",
+      0.1
+     ],
+     [
+      "crack",
+      0.4
+     ],
+     [
+      "crack",
+      0.55
+     ],
+     [
+      "pop",
+      0.78
+     ]
+    ]
+   },
+   {
+    "t": "And inside is a tree.",
+    "pause": 0.7,
+    "sfx": [
+     [
+      "ding",
+      0.5
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "sad",
+      0.45
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "He saw everything I did."
+     ],
+     [
+      "kid",
+      "Where are my friends?"
+     ]
+    ]
+   },
+   {
+    "t": "So now I plant trees. One hundred of them.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "pop",
+      0.15
+     ],
+     [
+      "pop",
+      0.35
+     ],
+     [
+      "pop",
+      0.55
+     ],
+     [
+      "pop",
+      0.75
+     ]
+    ]
+   },
+   {
+    "pause": 1.0,
+    "sfx": [
+     [
+      "tada",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "And he is counting."
+     ],
+     [
+      "kid",
+      "Fifty five to go!"
+     ]
+    ]
+   }
+  ]
+ },
+ "5_floor_is_lava": {
+  "title": [
+   "THE FLOOR",
+   "IS LAVA"
+  ],
+  "bpm": 132,
+  "key": 9,
+  "lines": [
+   {
+    "t": "This whole town just turned into lava. Five players. One winner.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "bubble",
+      0.05
+     ],
+     [
+      "ding",
+      0.75
+     ]
+    ]
+   },
+   {
+    "pause": 0.7,
+    "sfx": [
+     [
+      "bubble",
+      0.5
+     ],
+     [
+      "pop",
+      0.88
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Blue stood on a car."
+     ],
+     [
+      "blue",
+      "Totally safe."
+     ],
+     [
+      "bonk",
+      "Cars melt."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "bubble",
+      0.45
+     ],
+     [
+      "pop",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Pink stood on ice cream."
+     ],
+     [
+      "pink",
+      "Yummy!"
+     ],
+     [
+      "bonk",
+      "Ice cream melts faster."
+     ]
+    ]
+   },
+   {
+    "pause": 0.8,
+    "sfx": [
+     [
+      "tick",
+      0.1
+     ],
+     [
+      "tick",
+      0.2
+     ],
+     [
+      "tick",
+      0.3
+     ],
+     [
+      "fall",
+      0.6
+     ],
+     [
+      "pop",
+      0.92
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Green built a tower."
+     ],
+     [
+      "green",
+      "So tall!"
+     ],
+     [
+      "bonk",
+      "Too tall."
+     ]
+    ]
+   },
+   {
+    "t": "Now it's just me and Grandma.",
+    "pause": 0.4,
+    "sfx": [
+     [
+      "ding",
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "I climbed the highest roof.",
+    "pause": 0.35,
+    "sfx": [
+     [
+      "tick",
+      0.15
+     ],
+     [
+      "tick",
+      0.3
+     ],
+     [
+      "tick",
+      0.45
+     ],
+     [
+      "pop",
+      0.7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma just walked through it.",
+    "pause": 0.7,
+    "sfx": [
+     [
+      "step",
+      0.3
+     ],
+     [
+      "step",
+      0.45
+     ],
+     [
+      "step",
+      0.6
+     ],
+     [
+      "step",
+      0.75
+     ]
+    ]
+   },
+   {
+    "t": "She said: in my day, lava was hotter.",
+    "pause": 0.5,
+    "split": [
+     "She said:",
+     "In my day, lava was hotter."
+    ],
+    "v2": "grandma",
+    "sfx": []
+   },
+   {
+    "t": "Then my roof melted.",
+    "pause": 0.7,
+    "sfx": [
+     [
+      "bubble",
+      0.3
+     ],
+     [
+      "pop",
+      0.8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma wins. Again.",
+    "pause": 1.5,
+    "sfx": [
+     [
+      "tada",
+      0.2
+     ]
+    ]
+   }
+  ]
+ }
 }
