@@ -1,0 +1,194 @@
+{
+ "red_button_2": {
+  "title": [
+   "THIS FROG",
+   "KEEPS GROWING"
+  ],
+  "badge": "PART 2/3",
+  "outro": [
+   "PART 3",
+   "TOMORROW EVENING"
+  ],
+  "bpm": 116,
+  "key": 4,
+  "lines": [
+   {
+    "t": "Every time this frog croaks, he grows.",
+    "pause": 0.3,
+    "sfx": [
+     [
+      "croak",
+      0.35
+     ],
+     [
+      "croak",
+      0.76
+     ]
+    ]
+   },
+   {
+    "t": "By breakfast, he was as big as a house.",
+    "pause": 0.25,
+    "sfx": [
+     [
+      "thud",
+      0.15
+     ],
+     [
+      "ding",
+      0.75
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "By lunch, he wore the bakery."
+     ],
+     [
+      "baker",
+      "My bakery is a hat!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "thud",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "By dinner, he was bigger than the town."
+     ],
+     [
+      "mayor",
+      "Who turned off the sun?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.5,
+    "sfx": [],
+    "segs": [
+     [
+      "mayor",
+      "Please stop croaking."
+     ],
+     [
+      "frog",
+      "Okay!"
+     ],
+     [
+      "mayor",
+      "That was a croak."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "ding",
+      0.35
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Then Grandma said:"
+     ],
+     [
+      "grandma",
+      "Press it again!"
+     ]
+    ]
+   },
+   {
+    "t": "So I jumped on the button.",
+    "pause": 0.6,
+    "sfx": [
+     [
+      "boing",
+      0.2
+     ],
+     [
+      "click",
+      0.66
+     ]
+    ]
+   },
+   {
+    "t": "It worked! The frog got smaller.",
+    "pause": 0.35,
+    "sfx": [
+     [
+      "fall",
+      0.3
+     ],
+     [
+      "pop",
+      0.8
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [],
+    "segs": [
+     [
+      "grandma",
+      "Then why is he still huge?"
+     ],
+     [
+      "frog",
+      "Hello!"
+     ]
+    ]
+   },
+   {
+    "t": "Because we got smaller too.",
+    "pause": 0.65,
+    "sfx": [
+     [
+      "whoosh",
+      0.3
+     ],
+     [
+      "sad",
+      0.68
+     ]
+    ]
+   },
+   {
+    "t": "And the tiny chick? Not so tiny. Part three, tomorrow!",
+    "pause": 0.6,
+    "sfx": [
+     [
+      "thud",
+      0.12
+     ],
+     [
+      "cheep",
+      0.3
+     ],
+     [
+      "tada",
+      0.66
+     ]
+    ]
+   }
+  ]
+ }
+}
