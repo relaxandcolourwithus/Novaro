@@ -1,6 +1,6 @@
 # Novaro: Werkzeug für Blockwelt-Videos (@novaro446)
 
-Kurze, lustige 3D-Geschichten auf **Englisch** (1080x1920, 20–30 s). Hauptfigur ist **Bonk** (türkis, lila Pulli, Verkehrshütchen).
+Kurze, lustige 3D-Geschichten auf **Englisch** (1080x1920, 15–18 s). Hauptfigur ist **Bonk** (türkis, lila Pulli, Verkehrshütchen).
 Zielgruppe: Roblox-Fans ab 13, Inhalte familienfreundlich.
 
 ## Ablauf
@@ -24,7 +24,9 @@ Bonk = Puck, Erzähler (`narrator`) und Bäcker = Michael, Pro = Fenrir, Bürger
 Der Nutzer will abwechselnde Stimmen: In jeder Folge mindestens 2 bis 3 kurze Sätze von anderen Figuren, passend im Bild. Mund bewegen: `q.face(A.speak('pro')?'talk':'smile')`. `A.seg(k)` ist wahr, sobald Satz k der Zeile beginnt. Neue Figuren in `V` ergänzen und hier eintragen.
 
 ## Regeln für gute Folgen
-- Erster Satz ist sofort die verrückte Prämisse. 10–12 Szenen, jede mit genau einer klaren Aktion, die den Satz zeigt.
+- **Anfang (vom Nutzer am 29.12.2026 bestätigt):** Mitten im Chaos beginnen. Schon im ersten Bild geht etwas sichtbar schief und bewegt sich, kein ruhiges Hinstellen und Erklären. Grund: Bei den ersten Videos waren nach 3 Sekunden nur noch 18–30 % der Zuschauer da.
+- **Länge:** 15–18 s, etwa 8 Szenen, kurze Sätze, jede Szene mit genau einer klaren Aktion, die den Satz zeigt. Gilt auch für neue Serienteile. Vorlagen: `episodes/copy_teddy`, `episodes/outfit_contest`.
+- Gern ein kleiner Wettkampf („Wer gewinnt?“) und eine Frage in der Beschreibung. Orte, Tageszeit und Kamera abwechseln, nicht immer dieselbe Straße.
 - Drei Steigerungen, eine Wendung, ein richtiges Ende. Lustig, nicht hektisch: keine Reizüberflutung, kein Blitzen/Stroboskop, keine plötzlich lauten Töne, kein Horror.
 - Eigene Figuren und Welten. Keine fremden Figuren, Logos, Musik oder nachgebauten Spiele. Keine Robux-Versprechen, keine Kaufaufrufe, nichts Gefährliches zum Nachmachen.
 - Neue nützliche Bausteine in `lib.js` ergänzen, bestehende nicht verändern.
