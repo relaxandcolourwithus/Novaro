@@ -9,6 +9,6 @@ Zeiten: morgens 7:40, mittags 12:40, abends 18:40 (immer Serie)
 | 2026-12-28 | 7:40 | videos/2_just_one_egg.mp4 | I only wanted ONE egg 🥚 #roblox #funny #animation | gepostet |
 | 2026-12-28 | 12:40 | videos/3_noob_vs_pro.mp4 | The door was on the ROOF 🚪 #roblox #noobvspro #animation | gepostet |
 | 2026-12-28 | 18:40 | videos/2026-12-28-3-red_button_1.mp4 | He pressed the button 🔴 Part 1/3. Part 2 tomorrow evening! #roblox #series #animation | gepostet |
-| 2026-12-29 | 7:40 | videos/4_100_trees.mp4 | He saw everything 🌳 #roblox #mysteryegg #animation | Video freigegeben |
-| 2026-12-29 | 12:40 | videos/5_floor_is_lava.mp4 | Never challenge Grandma 👵 The giant frog is back tonight! #roblox #floorislava #animation | Video freigegeben, Beschreibung wartet auf Freigabe |
+| 2026-12-29 | 16:00 | videos/4_100_trees.mp4 | He saw everything 🌳 #roblox #mysteryegg #animation | freigegeben, geplant für 16:00 |
+| 2026-12-29 | 13:20 | videos/5_floor_is_lava.mp4 | Never challenge Grandma 👵 The giant frog is back tonight! #roblox #floorislava #animation | gepostet |
 | 2026-12-29 | 18:40 | videos/2026-12-29-3-red_button_2.mp4 | The frog won't stop growing 🐸 Part 2/3. Part 3 tomorrow evening! #roblox #series #animation | gebaut, wartet auf Freigabe |
