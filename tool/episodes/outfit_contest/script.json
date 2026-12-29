@@ -2,91 +2,72 @@
  "outfit_contest": {
   "title": [
    "NOOB VS PRO",
-   "OUTFIT CONTEST"
+   "BEST OUTFIT WINS"
   ],
-  "bpm": 112,
+  "bpm": 122,
   "key": 5,
   "lines": [
    {
-    "pause": 0.25,
+    "pause": 0.2,
     "sfx": [
      [
-      "ding",
-      0.15
+      "bonk",
+      0.2
      ]
     ],
     "segs": [
      [
       "bonk",
-      "Outfit contest! You can only wear things from home."
+      "Noob versus Pro! Best outfit wins."
      ]
     ]
    },
    {
-    "pause": 0.3,
+    "pause": 0.2,
     "sfx": [
      [
       "ding",
-      0.4
+      0.3
      ]
     ],
     "segs": [
-     [
-      "bonk",
-      "Pro found a golden cape."
-     ],
      [
       "pro",
-      "Too easy."
+      "Golden cape. Too easy."
      ]
     ]
    },
    {
-    "pause": 0.6,
-    "sfx": [
-     [
-      "bonk",
-      0.62
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "I found a bucket."
-     ]
-    ]
-   },
-   {
-    "pause": 0.3,
+    "pause": 0.2,
     "sfx": [
      [
       "pop",
-      0.2
+      0.1
      ]
     ],
     "segs": [
      [
       "bonk",
-      "The baker came as a cake."
+      "The baker is a cake."
      ],
      [
       "baker",
-      "Please do not eat me."
+      "Do not eat me!"
      ]
     ]
    },
    {
-    "pause": 0.35,
+    "pause": 0.2,
     "sfx": [
      [
       "thud",
-      0.2
+      0.1
      ]
     ],
     "segs": [
      [
       "bonk",
-      "Grandma came as her sofa."
+      "Grandma wore her sofa."
      ],
      [
       "grandma",
@@ -95,41 +76,22 @@
     ]
    },
    {
-    "pause": 0.35,
-    "sfx": [
-     [
-      "tick",
-      0.3
-     ],
-     [
-      "tick",
-      0.6
-     ]
-    ],
-    "segs": [
-     [
-      "mayor",
-      "Wow. This is so hard."
-     ]
-    ]
-   },
-   {
-    "pause": 0.9,
+    "pause": 0.6,
     "sfx": [
      [
       "wind",
-      0.1
+      0.05
      ]
     ],
     "segs": [
      [
       "bonk",
-      "Then came the wind."
+      "Then came the wind!"
      ]
     ]
    },
    {
-    "pause": 0.6,
+    "pause": 0.45,
     "sfx": [
      [
       "pop",
@@ -151,58 +113,31 @@
     "segs": [
      [
       "bonk",
-      "And everything landed on the hen."
+      "And the hen got everything."
      ]
     ]
    },
    {
-    "pause": 0.35,
-    "sfx": [
-     [
-      "step",
-      0.15
-     ],
-     [
-      "step",
-      0.3
-     ],
-     [
-      "step",
-      0.45
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "She just kept walking."
-     ],
-     [
-      "hen",
-      "Excuse me."
-     ]
-    ]
-   },
-   {
-    "pause": 0.8,
+    "pause": 0.6,
     "sfx": [
      [
       "tada",
-      0.4
+      0.35
      ]
     ],
     "segs": [
      [
       "mayor",
-      "We have a winner!"
+      "The hen wins!"
      ]
     ]
    },
    {
-    "pause": 1.2,
+    "pause": 0.9,
     "sfx": [
      [
       "pop",
-      0.15
+      0.1
      ],
      [
       "cluck",
@@ -212,7 +147,7 @@
     "segs": [
      [
       "bonk",
-      "Now the whole town dresses like her."
+      "Now Pro dresses like her."
      ],
      [
       "pro",

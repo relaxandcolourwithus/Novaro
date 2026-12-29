@@ -1,33 +1,33 @@
 {
  "copy_teddy": {
   "title": [
-   "MY TOWN MUST",
+   "LAST ONE LOSES",
    "COPY THE TEDDY"
   ],
-  "bpm": 118,
+  "bpm": 126,
   "key": 2,
   "lines": [
    {
-    "pause": 0.25,
+    "pause": 0.15,
     "sfx": [
      [
-      "pop",
-      0.35
+      "boing",
+      0.02
      ],
      [
-      "pop",
-      0.7
+      "land",
+      0.5
      ]
     ],
     "segs": [
      [
       "bonk",
-      "In my town, everybody copies the teddy."
+      "My town is upside down. Blame the teddy!"
      ]
     ]
    },
    {
-    "pause": 0.35,
+    "pause": 0.3,
     "sfx": [
      [
       "whoosh",
@@ -41,54 +41,12 @@
     "segs": [
      [
       "mayor",
-      "Ready? Throw!"
-     ],
-     [
-      "bonk",
-      "He lands, and we freeze."
+      "Copy him! Last one loses!"
      ]
     ]
    },
    {
-    "pause": 0.3,
-    "sfx": [
-     [
-      "land",
-      0.3
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "On Monday, he landed on one leg."
-     ],
-     [
-      "baker",
-      "Easy!"
-     ]
-    ]
-   },
-   {
-    "pause": 0.3,
-    "sfx": [
-     [
-      "boing",
-      0.3
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "On Tuesday, he landed upside down."
-     ],
-     [
-      "grandma",
-      "My poor bun!"
-     ]
-    ]
-   },
-   {
-    "pause": 0.3,
+    "pause": 0.35,
     "sfx": [
      [
       "splash",
@@ -96,22 +54,18 @@
      ],
      [
       "bubble",
-      0.7
+      0.6
      ]
     ],
     "segs": [
      [
       "bonk",
-      "On Wednesday, he sat in the fountain."
-     ],
-     [
-      "mayor",
-      "I love this rule."
+      "Fountain? Everybody in!"
      ]
     ]
    },
    {
-    "pause": 0.4,
+    "pause": 0.25,
     "sfx": [
      [
       "pop",
@@ -119,13 +73,13 @@
      ],
      [
       "ding",
-      0.75
+      0.7
      ]
     ],
     "segs": [
      [
       "bonk",
-      "On Thursday, he hugged Grandma."
+      "He hugged Grandma."
      ],
      [
       "grandma",
@@ -134,7 +88,7 @@
     ]
    },
    {
-    "pause": 0.35,
+    "pause": 0.25,
     "sfx": [
      [
       "step",
@@ -142,30 +96,7 @@
      ],
      [
       "step",
-      0.42
-     ],
-     [
-      "step",
-      0.54
-     ],
-     [
-      "step",
-      0.66
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "But on Friday, a dog took the teddy."
-     ]
-    ]
-   },
-   {
-    "pause": 0.7,
-    "sfx": [
-     [
-      "step",
-      0.5
+      0.45
      ],
      [
       "step",
@@ -173,18 +104,37 @@
      ],
      [
       "step",
-      0.7
-     ],
-     [
-      "step",
-      0.8
+      0.75
      ]
     ],
     "segs": [
      [
-      "pink",
-      "Now what?"
+      "bonk",
+      "Then a dog stole him!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.45,
+    "sfx": [
+     [
+      "step",
+      0.4
      ],
+     [
+      "step",
+      0.55
+     ],
+     [
+      "step",
+      0.7
+     ],
+     [
+      "step",
+      0.85
+     ]
+    ],
+    "segs": [
      [
       "mayor",
       "Follow that teddy!"
@@ -192,59 +142,48 @@
     ]
    },
    {
-    "pause": 0.4,
+    "pause": 0.35,
     "sfx": [
      [
-      "sad",
-      0.7
+      "land",
+      0.3
+     ],
+     [
+      "land",
+      0.45
+     ],
+     [
+      "land",
+      0.6
      ]
     ],
     "segs": [
      [
       "bonk",
-      "We ran all day. Then the dog fell asleep."
+      "The dog fell asleep. So did we."
      ]
     ]
    },
    {
-    "pause": 0.7,
-    "sfx": [
-     [
-      "land",
-      0.35
-     ],
-     [
-      "land",
-      0.5
-     ],
-     [
-      "land",
-      0.65
-     ]
-    ],
-    "segs": [
-     [
-      "bonk",
-      "So the whole town fell asleep too."
-     ]
-    ]
-   },
-   {
-    "pause": 1.2,
+    "pause": 0.8,
     "sfx": [
      [
       "pop",
-      0.25
+      0.2
      ],
      [
-      "ding",
-      0.72
+      "tada",
+      0.74
      ]
     ],
     "segs": [
      [
       "bonk",
-      "And the teddy? He copied us."
+      "Last one awake? The teddy."
+     ],
+     [
+      "mayor",
+      "He lost!"
      ]
     ]
    }
