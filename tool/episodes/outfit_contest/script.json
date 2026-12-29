@@ -1,0 +1,225 @@
+{
+ "outfit_contest": {
+  "title": [
+   "NOOB VS PRO",
+   "OUTFIT CONTEST"
+  ],
+  "bpm": 112,
+  "key": 5,
+  "lines": [
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "ding",
+      0.15
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Outfit contest! You can only wear things from home."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "ding",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Pro found a golden cape."
+     ],
+     [
+      "pro",
+      "Too easy."
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "bonk",
+      0.62
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "I found a bucket."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "The baker came as a cake."
+     ],
+     [
+      "baker",
+      "Please do not eat me."
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "thud",
+      0.2
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Grandma came as her sofa."
+     ],
+     [
+      "grandma",
+      "Very comfy."
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "tick",
+      0.3
+     ],
+     [
+      "tick",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Wow. This is so hard."
+     ]
+    ]
+   },
+   {
+    "pause": 0.9,
+    "sfx": [
+     [
+      "wind",
+      0.1
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Then came the wind."
+     ]
+    ]
+   },
+   {
+    "pause": 0.6,
+    "sfx": [
+     [
+      "pop",
+      0.35
+     ],
+     [
+      "pop",
+      0.5
+     ],
+     [
+      "bonk",
+      0.65
+     ],
+     [
+      "cluck",
+      0.78
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "And everything landed on the hen."
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "step",
+      0.15
+     ],
+     [
+      "step",
+      0.3
+     ],
+     [
+      "step",
+      0.45
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "She just kept walking."
+     ],
+     [
+      "hen",
+      "Excuse me."
+     ]
+    ]
+   },
+   {
+    "pause": 0.8,
+    "sfx": [
+     [
+      "tada",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "We have a winner!"
+     ]
+    ]
+   },
+   {
+    "pause": 1.2,
+    "sfx": [
+     [
+      "pop",
+      0.15
+     ],
+     [
+      "cluck",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Now the whole town dresses like her."
+     ],
+     [
+      "pro",
+      "Cluck."
+     ]
+    ]
+   }
+  ]
+ }
+}

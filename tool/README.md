@@ -30,4 +30,4 @@ Der Nutzer will abwechselnde Stimmen: In jeder Folge mindestens 2 bis 3 kurze S�
 - Neue nützliche Bausteine in `lib.js` ergänzen, bestehende nicht verändern.
 
 ## Schon gemacht
-no jumping town · steal one egg · noob vs pro house · 100 trees · floor is lava · red button (Serie, siehe series.md)
+no jumping town · steal one egg · noob vs pro house · 100 trees · floor is lava · red button (Serie, siehe series.md) · copy the teddy · outfit contest (noob vs pro)

@@ -1,0 +1,253 @@
+{
+ "copy_teddy": {
+  "title": [
+   "MY TOWN MUST",
+   "COPY THE TEDDY"
+  ],
+  "bpm": 118,
+  "key": 2,
+  "lines": [
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "pop",
+      0.35
+     ],
+     [
+      "pop",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "In my town, everybody copies the teddy."
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "whoosh",
+      0.25
+     ],
+     [
+      "thud",
+      0.62
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Ready? Throw!"
+     ],
+     [
+      "bonk",
+      "He lands, and we freeze."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "land",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "On Monday, he landed on one leg."
+     ],
+     [
+      "baker",
+      "Easy!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "boing",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "On Tuesday, he landed upside down."
+     ],
+     [
+      "grandma",
+      "My poor bun!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "splash",
+      0.3
+     ],
+     [
+      "bubble",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "On Wednesday, he sat in the fountain."
+     ],
+     [
+      "mayor",
+      "I love this rule."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ],
+     [
+      "ding",
+      0.75
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "On Thursday, he hugged Grandma."
+     ],
+     [
+      "grandma",
+      "Finally!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "step",
+      0.3
+     ],
+     [
+      "step",
+      0.42
+     ],
+     [
+      "step",
+      0.54
+     ],
+     [
+      "step",
+      0.66
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "But on Friday, a dog took the teddy."
+     ]
+    ]
+   },
+   {
+    "pause": 0.7,
+    "sfx": [
+     [
+      "step",
+      0.5
+     ],
+     [
+      "step",
+      0.6
+     ],
+     [
+      "step",
+      0.7
+     ],
+     [
+      "step",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "pink",
+      "Now what?"
+     ],
+     [
+      "mayor",
+      "Follow that teddy!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "sad",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "We ran all day. Then the dog fell asleep."
+     ]
+    ]
+   },
+   {
+    "pause": 0.7,
+    "sfx": [
+     [
+      "land",
+      0.35
+     ],
+     [
+      "land",
+      0.5
+     ],
+     [
+      "land",
+      0.65
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "So the whole town fell asleep too."
+     ]
+    ]
+   },
+   {
+    "pause": 1.2,
+    "sfx": [
+     [
+      "pop",
+      0.25
+     ],
+     [
+      "ding",
+      0.72
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "And the teddy? He copied us."
+     ]
+    ]
+   }
+  ]
+ }
+}
