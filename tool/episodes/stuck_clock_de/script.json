@@ -1,0 +1,185 @@
+{
+ "stuck_clock_de": {
+  "lang": "de",
+  "title": [
+   "HILFE, ICH HÄNG",
+   "AN DER UHR"
+  ],
+  "bpm": 124,
+  "key": 7,
+  "lines": [
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "whoosh",
+      0.1
+     ],
+     [
+      "whoosh",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Hilfe! Ich häng am Zeiger fest!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "tick",
+      0.2
+     ],
+     [
+      "tick",
+      0.4
+     ],
+     [
+      "tick",
+      0.6
+     ],
+     [
+      "tick",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Stopp! Jede Runde ist ein Jahr!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Der Bäcker hat schon einen Bart."
+     ],
+     [
+      "baker",
+      "Bis zum Boden!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "boing",
+      0.45
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Oma ist hundertfünfzig."
+     ],
+     [
+      "grandma",
+      "Läuft bei mir!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "whoosh",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "pro",
+      "Dann halt rückwärts!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "pop",
+      0.15
+     ],
+     [
+      "pop",
+      0.25
+     ],
+     [
+      "pop",
+      0.35
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Zu weit! Jetzt sind alle Babys!"
+     ],
+     [
+      "kid",
+      "Mama!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "cluck",
+      0.1
+     ],
+     [
+      "click",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Nur das Huhn bleibt cool."
+     ],
+     [
+      "hen",
+      "Fertig."
+     ]
+    ]
+   },
+   {
+    "pause": 1.0,
+    "sfx": [
+     [
+      "tada",
+      0.12
+     ],
+     [
+      "pop",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Geschafft! Guten Rutsch!"
+     ],
+     [
+      "pro",
+      "Und ich?"
+     ]
+    ]
+   }
+  ]
+ }
+}

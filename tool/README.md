@@ -21,7 +21,7 @@ Zielgruppe: Roblox-Fans ab 13, Inhalte familienfreundlich.
 - Untertitel liegen bei y 1395, Titel oben bis 470, Serien-Abzeichen bei 215. Gesichter dort frei halten.
 
 ## Stimmen (vom Nutzer ausgesucht, feste Besetzung in `V` in audio.py)
-Bonk = Puck, Erzähler (`narrator`) und Bäcker = Michael, Pro = Fenrir, Bürgermeisterin = Bella, Oma und Huhn (`hen`) = Heart, Frosch = Fable, Blau = Michael, Pink und Kinderfiguren (`kid`) = Bella, Grün = Fable.
+Bonk = Puck, Erzähler (`narrator`) und Bäcker = Michael, Pro = Fenrir, Bürgermeisterin = Bella, Oma und Huhn (`hen`) = Heart, Frosch = Fable, zweiter Bonk (`bonk2`, Serie 2) = Puck etwas höher, Blau = Michael, Pink und Kinderfiguren (`kid`) = Bella, Grün = Fable.
 Der Nutzer will abwechselnde Stimmen: In jeder Folge mindestens 2 bis 3 kurze Sätze von anderen Figuren, passend im Bild. Mund bewegen: `q.face(A.speak('pro')?'talk':'smile')`. `A.seg(k)` ist wahr, sobald Satz k der Zeile beginnt. Neue Figuren in `V` ergänzen und hier eintragen.
 
 **Deutsch-Test (Ja des Nutzers am 30.12.2026):** Die Mittagsvideos am 31.12.2026, 1.1. und 2.1.2027 sind komplett deutsch: Stimmen, Untertitel, Titel, alle `A.label`-Texte, Schilder und die Beschreibung. Morgens und abends bleibt Englisch. Ab 3.1. mittags wieder Englisch, bis der Nutzer nach der Auswertung entscheidet.
@@ -29,11 +29,11 @@ In script.json `"lang": "de"` setzen, dann nimmt audio.py die Besetzung `V_DE` (
 
 ## Regeln für gute Folgen
 - **Anfang (vom Nutzer am 29.12.2026 bestätigt):** Mitten im Chaos beginnen. Schon im ersten Bild geht etwas sichtbar schief und bewegt sich, kein ruhiges Hinstellen und Erklären. Grund: Bei den ersten Videos waren nach 3 Sekunden nur noch 18–30 % der Zuschauer da.
-- **Länge:** 15–18 s, etwa 8 Szenen, kurze Sätze, jede Szene mit genau einer klaren Aktion, die den Satz zeigt. Gilt auch für neue Serienteile. Vorlagen: `episodes/copy_teddy`, `episodes/outfit_contest`.
+- **Länge:** 15–18 s, etwa 8 Szenen, kurze Sätze, jede Szene mit genau einer klaren Aktion, die den Satz zeigt. Gilt auch für neue Serienteile. Vorlagen: `episodes/copy_teddy`, `episodes/outfit_contest`, `episodes/runaway_chair` (lebender Stuhl), `episodes/stuck_clock_de` (Turmuhr, Babys, Bart).
 - Gern ein kleiner Wettkampf („Wer gewinnt?“) und eine Frage in der Beschreibung. Orte, Tageszeit und Kamera abwechseln, nicht immer dieselbe Straße.
 - Drei Steigerungen, eine Wendung, ein richtiges Ende. Lustig, nicht hektisch: keine Reizüberflutung, kein Blitzen/Stroboskop, keine plötzlich lauten Töne, kein Horror.
 - Eigene Figuren und Welten. Keine fremden Figuren, Logos, Musik oder nachgebauten Spiele. Keine Robux-Versprechen, keine Kaufaufrufe, nichts Gefährliches zum Nachmachen.
 - Neue nützliche Bausteine in `lib.js` ergänzen, bestehende nicht verändern.
 
 ## Schon gemacht
-no jumping town · steal one egg · noob vs pro house · 100 trees · floor is lava · red button (Serie, siehe series.md) · copy the teddy · outfit contest (noob vs pro)
+no jumping town · steal one egg · noob vs pro house · 100 trees · floor is lava · red button (Serie, siehe series.md) · copy the teddy · outfit contest (noob vs pro) · runaway chair (Reise nach Jerusalem) · stuck clock (deutsch, Silvester, Zeit läuft zu schnell)

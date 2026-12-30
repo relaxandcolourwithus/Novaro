@@ -12,7 +12,7 @@ else:
     tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'model.onnx',voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',lexicon=d+'lexicon-us-en.txt'),num_threads=2)))
 PUCK,FENRIR,MICHAEL,HEART,BELLA,FABLE=18,14,16,3,2,25
 # Figur: (Stimme, Tempo, Tonhoehe). Feste Besetzung, nicht wechseln.
-V={'bonk':(PUCK,1.02,1),'narrator':(MICHAEL,1.05,1),'pro':(FENRIR,1.0,1),'baker':(MICHAEL,1.0,1),'blue':(MICHAEL,1.05,1.04),'green':(FABLE,1.12,1.03),'mayor':(BELLA,1.0,1),'pink':(BELLA,1.05,1.05),'grandma':(HEART,.88,.95),'hen':(HEART,.95,1),'kid':(BELLA,1.0,1.14),'frog':(FABLE,.95,.84)}
+V={'bonk':(PUCK,1.02,1),'bonk2':(PUCK,1.02,1.1),'narrator':(MICHAEL,1.05,1),'pro':(FENRIR,1.0,1),'baker':(MICHAEL,1.0,1),'blue':(MICHAEL,1.05,1.04),'green':(FABLE,1.12,1.03),'mayor':(BELLA,1.0,1),'pink':(BELLA,1.05,1.05),'grandma':(HEART,.88,.95),'hen':(HEART,.95,1),'kid':(BELLA,1.0,1.14),'frog':(FABLE,.95,.84)}
 # Deutsche Besetzung (Supertonic 3), nur wenn in script.json "lang":"de" steht
 V_DE={'bonk':(5,1.2,1.06),'narrator':(8,1.2,1),'pro':(9,1.12,1),'baker':(8,1.15,.97),'blue':(7,1.2,1.03),'green':(6,1.25,1.08),'mayor':(4,1.15,1),'pink':(3,1.2,1.04),'grandma':(0,1.05,.94),'hen':(1,1.12,1),'kid':(3,1.15,1.12),'frog':(6,1.1,.84)}
 def gen(t,sid,sp):

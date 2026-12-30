@@ -1,0 +1,213 @@
+{
+ "red_button_3": {
+  "title": [
+   "WE ARE TINY",
+   "THE CHICK IS NOT"
+  ],
+  "badge": "PART 3/3",
+  "outro": [
+   "NEW SERIES",
+   "TOMORROW EVENING"
+  ],
+  "bpm": 120,
+  "key": 4,
+  "lines": [
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "cheep",
+      0.05
+     ],
+     [
+      "step",
+      0.2
+     ],
+     [
+      "step",
+      0.4
+     ],
+     [
+      "step",
+      0.6
+     ],
+     [
+      "step",
+      0.8
+     ],
+     [
+      "cheep",
+      0.85
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "We are tiny. This chick is not!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "step",
+      0.2
+     ],
+     [
+      "step",
+      0.4
+     ],
+     [
+      "step",
+      0.6
+     ],
+     [
+      "step",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "To the red button!"
+     ],
+     [
+      "grandma",
+      "Hold on!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "boing",
+      0.2
+     ],
+     [
+      "boing",
+      0.5
+     ],
+     [
+      "sad",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "We jumped. Too light."
+     ]
+    ]
+   },
+   {
+    "pause": 0.4,
+    "sfx": [
+     [
+      "cheep",
+      0.2
+     ],
+     [
+      "click",
+      0.62
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "So the chick sat on it."
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "ding",
+      0.02
+     ],
+     [
+      "thud",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "frog",
+      "Coming!"
+     ],
+     [
+      "bonk",
+      "It was a doorbell?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "sad",
+      0.35
+     ]
+    ],
+    "segs": [
+     [
+      "frog",
+      "I just want friends."
+     ],
+     [
+      "grandma",
+      "Come for dinner!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ],
+     [
+      "tada",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "And we were big again!"
+     ]
+    ]
+   },
+   {
+    "pause": 1.15,
+    "sfx": [
+     [
+      "thud",
+      0.27
+     ],
+     [
+      "thud",
+      0.33
+     ],
+     [
+      "pop",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "The end! Who knocked?"
+     ],
+     [
+      "bonk2",
+      "Hi! I'm Bonk."
+     ]
+    ]
+   }
+  ]
+ }
+}

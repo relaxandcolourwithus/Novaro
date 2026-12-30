@@ -13,12 +13,13 @@ Vom Nutzer am 30.12.2026 gewünscht: Trends laufend auswerten, sich daran halten
 |---|---|---|---|---|---|---|---|
 | no_jumping | 27.12. 17:05 | 25 s | 4 | - | - | 1 | 30.12. mittags, kaum ausgespielt |
 | just_one_egg | 28.12. 7:40 | 26 s | 2 | - | - | 1 | 30.12. mittags, kaum ausgespielt |
-| noob_vs_pro | 28.12. 12:40 | 28 s | 7537 | 18 % | 5 % | 10 | 30.12. mittags |
-| red_button_1 | 28.12. 18:40 | 28 s | 562 | 30 % | 4 % | 6 | 30.12. mittags |
-| floor_is_lava | 29.12. 13:20 | 28 s | 538 | 24 % | 5 % | 1 | 30.12. mittags |
-| 100_trees | 29.12. 16:00 | 25 s | 576 | 29 % | 11 % | 1 | 30.12. mittags |
-| copy_teddy | 30.12. 7:40 | 16 s | 895 | 37 % | 13 % | 8 | 30.12. mittags, vorläufig |
-| outfit_contest | 30.12. 12:40 | 17 s | 432 | 28 % | 8 % | 1 | 30.12. mittags, erst kurz online |
+| noob_vs_pro | 28.12. 12:40 | 28 s | 7537 | 18 % | 5 % | 10 | 30.12. 20 Uhr |
+| red_button_1 | 28.12. 18:40 | 28 s | 562 | 30 % | 4 % | 6 | 30.12. 20 Uhr |
+| floor_is_lava | 29.12. 13:20 | 28 s | 538 | 24 % | 5 % | 1 | 30.12. 20 Uhr |
+| 100_trees | 29.12. 16:00 | 25 s | 576 | 29 % | 11 % | 1 | 30.12. 20 Uhr |
+| copy_teddy | 30.12. 7:40 | 16 s | 896 | 37 % | 13 % | 8 | 30.12. 20 Uhr, vorläufig (12 h) |
+| outfit_contest | 30.12. 12:40 | 17 s | 519 | 28 % | 8 % | 1 | 30.12. 20 Uhr, vorläufig (7 h) |
+| red_button_2 | 30.12. 18:40 | 30 s | 30 | - | - | 0 | 30.12. 20 Uhr, erst 1 h online |
 
 Länder (bisher nur für zwei Videos): noob_vs_pro 91 % Deutschland, red_button_1 72 % Deutschland + 9 % Österreich + 6 % Schweiz.
 
@@ -29,9 +30,17 @@ Länder (bisher nur für zwei Videos): noob_vs_pro 91 % Deutschland, red_button_
 | 31.12.2026 | Mittagsvideo drei Tage lang auf Deutsch (31.12., 1.1., 2.1.), morgens und abends Englisch | freigegeben am 30.12. Auswerten im Lauf am 3.1. abends: 3-Sekunden-Wert, Durchschauquote, Aufrufe, Kommentare gegen die englischen Videos derselben Tage. Ergebnis und Empfehlung dem Nutzer zeigen, er entscheidet |
 
 ## Beobachtungen
+- 30.12. abends: Die meisten Zuschauer gehen zwischen Sekunde 1 und 3 (copy_teddy 76 % → 37 %, outfit_contest 65 % → 28 %). Danach fällt die Kurve nur noch langsam. Also zählt das erste Bild am meisten.
+- 31.12.: Alle drei Videos zeigen die verrückte Idee ab Bild 1 (Stuhl galoppiert, Bonk hängt an der Uhr, Bonk hängt am Kükenschnabel). Das ist die Anwendung der Startregel, kein eigener Test. Der Test des Tages ist Deutsch am Mittag.
+- runaway_chair enthält ein Suchbild („Can you spot it?“). Kommentare beobachten.
 - copy_teddy zeigt im ersten Bild etwas Unmögliches (ganze Stadt steht Kopf). outfit_contest zeigt zwei stehende Figuren, der Eimer fällt erst danach. Vermutung: Das allererste Bild muss die verrückte Idee schon zeigen. Bei den nächsten Videos prüfen.
 - Fragen in der Beschreibung haben bisher keine Kommentare gebracht (2 Videos).
 
 ## Trends
 - „In this town / Huss huss huss“: laut Growthcurve (9.12.2026) nach etwa drei Wochen abgenutzt. Hashtag #inthistown und das Format nicht mehr einsetzen, außer es gibt neue Belege.
 - Allgemeine Ratgeber zu viralen Videos (OpusClip, Semrush) belegen keine 3-Sekunden-Werte und haben Eigeninteressen. Eigene Messwerte zählen mehr.
+- 30.12.: Party-Spiele ohne Horror sind in den Roblox-Charts vertreten, z. B. „50 Player Musical Chairs“ mit 17.000 Spielern (newtoplay.com, 29.12.). Wachstum dort nicht belegt. Als Idee genutzt: runaway_chair.
+- 30.12.: Jahresrückblicke und „Losing Our Baby Faces“ (älter/jünger werden) in der TikTok-Liste von New Engen (25.12.). Nach Neujahr vermutlich vorbei. Als Idee genutzt: stuck_clock_de.
+- 30.12.: „obby but you shrink every stage“ 7 von 7 Tagen in den Trends (trendoday.com, KW 52). Schrumpfen passt zu red_button_3.
+- 30.12.: „Copy the Monkey“ und „Huss Huss Huss“ stehen noch bei New Engen, aber beides hatten wir schon bzw. ist abgenutzt. Horror führt die Roblox-Charts an, passt nicht zu uns.
+- Weitere Ideen: Thrift Off! (Secondhand-Mode, 84.000 → 164.301 Spieler in drei Tagen, newtoplay.com 29.12.), Verstecken (Mouse Hide & Seek 49.000).
