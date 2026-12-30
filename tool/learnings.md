@@ -26,7 +26,7 @@ Länder (bisher nur für zwei Videos): noob_vs_pro 91 % Deutschland, red_button_
 | Start | Änderung | Stand |
 |---|---|---|
 | 30.12.2026 | Anfang mitten im Chaos, 15 bis 18 s, Wettkampf | läuft. copy_teddy bester Wert nach 3 s und bis Ende, outfit_contest nur mittel. Noch nicht entschieden |
-| offen | Deutsche statt englische Stimmen und Untertitel | NUR nach Ja des Nutzers |
+| 31.12.2026 | Mittagsvideo drei Tage lang auf Deutsch (31.12., 1.1., 2.1.), morgens und abends Englisch | freigegeben am 30.12. Auswerten im Lauf am 3.1. abends: 3-Sekunden-Wert, Durchschauquote, Aufrufe, Kommentare gegen die englischen Videos derselben Tage. Ergebnis und Empfehlung dem Nutzer zeigen, er entscheidet |
 
 ## Beobachtungen
 - copy_teddy zeigt im ersten Bild etwas Unmögliches (ganze Stadt steht Kopf). outfit_contest zeigt zwei stehende Figuren, der Eimer fällt erst danach. Vermutung: Das allererste Bild muss die verrückte Idee schon zeigen. Bei den nächsten Videos prüfen.

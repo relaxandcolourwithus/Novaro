@@ -1,13 +1,25 @@
-import sys,json,numpy as np,sherpa_onnx,glob,soundfile as sf,os
+import sys,json,os
 SR=44100
-HERE=os.path.dirname(os.path.abspath(__file__));os.chdir(HERE);EP=sys.argv[1];os.makedirs('work',exist_ok=True)
-d='tts/kokoro-multi-lang-v1_0/'
-tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'model.onnx',voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',lexicon=d+'lexicon-us-en.txt'),num_threads=2)))
+HERE=os.path.dirname(os.path.abspath(__file__));os.chdir(HERE);EP=sys.argv[1]
+J=json.load(open(f'episodes/{EP}/script.json'));DE=any(v.get('lang')=='de' for v in J.values())
+if DE:sys.path.insert(0,os.path.join(HERE,'tts/py_de'))
+import numpy as np,sherpa_onnx,glob,soundfile as sf
+if DE:
+    d='tts/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'
+    tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(duration_predictor=d+'duration_predictor.int8.onnx',text_encoder=d+'text_encoder.int8.onnx',vector_estimator=d+'vector_estimator.int8.onnx',vocoder=d+'vocoder.int8.onnx',tts_json=d+'tts.json',unicode_indexer=d+'unicode_indexer.bin',voice_style=d+'voice.bin'),num_threads=2)))
+else:
+    d='tts/kokoro-multi-lang-v1_0/'
+    tts=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'model.onnx',voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',lexicon=d+'lexicon-us-en.txt'),num_threads=2)))
 PUCK,FENRIR,MICHAEL,HEART,BELLA,FABLE=18,14,16,3,2,25
 # Figur: (Stimme, Tempo, Tonhoehe). Feste Besetzung, nicht wechseln.
 V={'bonk':(PUCK,1.02,1),'narrator':(MICHAEL,1.05,1),'pro':(FENRIR,1.0,1),'baker':(MICHAEL,1.0,1),'blue':(MICHAEL,1.05,1.04),'green':(FABLE,1.12,1.03),'mayor':(BELLA,1.0,1),'pink':(BELLA,1.05,1.05),'grandma':(HEART,.88,.95),'hen':(HEART,.95,1),'kid':(BELLA,1.0,1.14),'frog':(FABLE,.95,.84)}
+# Deutsche Besetzung (Supertonic 3), nur wenn in script.json "lang":"de" steht
+V_DE={'bonk':(5,1.2,1.06),'narrator':(8,1.2,1),'pro':(9,1.12,1),'baker':(8,1.15,.97),'blue':(7,1.2,1.03),'green':(6,1.25,1.08),'mayor':(4,1.15,1),'pink':(3,1.2,1.04),'grandma':(0,1.05,.94),'hen':(1,1.12,1),'kid':(3,1.15,1.12),'frog':(6,1.1,.84)}
+def gen(t,sid,sp):
+    if not DE:return tts.generate(t,sid=sid,speed=sp)
+    g=sherpa_onnx.GenerationConfig();g.sid=sid;g.speed=sp;g.num_steps=8;g.extra={'lang':'de'};return tts.generate(t,g)
 def say(t,v):
-    sid,sp,pitch=V[v]; a=tts.generate(t,sid=sid,speed=sp); x=np.array(a.samples,dtype=np.float32)
+    sid,sp,pitch=(V_DE if DE else V)[v]; a=gen(t,sid,sp); x=np.array(a.samples,dtype=np.float32)
     n=int(len(x)*SR/a.sample_rate/pitch); x=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x)
     k=np.where(np.abs(x)>0.012)[0]; x=x[max(0,k[0]-400):k[-1]+2200]
     x[-800:]*=np.linspace(1,0,800); r=np.sqrt(np.mean(x**2)); return np.tanh(x*0.15/r*1.1)*0.85
@@ -61,7 +73,7 @@ def music(L,bpm,key,seed):
             k=(q*2+e)%8;add((q+e/2)*b,hat)
             if mask[k]:f=N(c[pat[k]]+12*octv[k]+12);add((q+e/2)*b,sw(f,f,.3,6,.25)*.12)
     y=y[:int(L*SR)];y[-SR:]*=np.linspace(1,0,SR);return y
-J=json.load(open(f'episodes/{EP}/script.json'));out={}
+out={}
 for vi,(k,v) in enumerate(J.items()):
     cur=.12;voc=[];sfx=[];lines=[]
     for l in v['lines']:
