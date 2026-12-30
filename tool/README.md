@@ -4,6 +4,7 @@ Kurze, lustige 3D-Geschichten auf **Englisch** (1080x1920, 15–18 s). Hauptfigu
 Zielgruppe: Roblox-Fans ab 13, Inhalte familienfreundlich.
 
 ## Ablauf
+0. **Pflicht jeden Tag:** `tool/learnings.md` lesen, den täglichen Ablauf darin ausführen (messen, vergleichen, eine Sache testen) und fortschreiben
 1. `sh tool/setup.sh` (einmal pro Sitzung)
 2. `tool/episodes/<name>/script.json` und `shots.js` anlegen. Vorlage: `episodes/red_button_1` (weitere Szenen: `scenes.js`, `episodes/first_five/script.json`)
 3. `python3 tool/build.py <name> audio` erzeugt Stimme, Musik, Töne, Zeitplan
