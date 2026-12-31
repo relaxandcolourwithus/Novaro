@@ -1,0 +1,184 @@
+{
+ "moving_house": {
+  "title": [
+   "GRANDMA IS STILL",
+   "IN THE HOUSE"
+  ],
+  "bpm": 130,
+  "key": 5,
+  "lines": [
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "whoosh",
+      0.05
+     ],
+     [
+      "step",
+      0.4
+     ],
+     [
+      "step",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "I'm moving a house. Grandma is still in it!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "bubble",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "grandma",
+      "Don't spill my soup!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "boing",
+      0.3
+     ],
+     [
+      "thud",
+      0.4
+     ],
+     [
+      "crunch",
+      0.62
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Tiny bump. There goes the door."
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "step",
+      0.2
+     ],
+     [
+      "step",
+      0.4
+     ],
+     [
+      "step",
+      0.6
+     ],
+     [
+      "step",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "No houses in the fast lane!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "crack",
+      0.25
+     ],
+     [
+      "whoosh",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Then the rope broke."
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ],
+     [
+      "fall",
+      0.55
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "She hit the ramp!"
+     ],
+     [
+      "grandma",
+      "Wheee!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "land",
+      0.14
+     ],
+     [
+      "tada",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Perfect landing. Not one drop!"
+     ]
+    ]
+   },
+   {
+    "pause": 1.0,
+    "sfx": [
+     [
+      "thud",
+      0.36
+     ],
+     [
+      "splash",
+      0.45
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Let me carry that!"
+     ],
+     [
+      "grandma",
+      "Bonk!"
+     ]
+    ]
+   }
+  ]
+ }
+}

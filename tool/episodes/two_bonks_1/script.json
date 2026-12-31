@@ -1,0 +1,189 @@
+{
+ "two_bonks_1": {
+  "title": [
+   "THIS GUY STOLE",
+   "MY FACE"
+  ],
+  "badge": "PART 1/3",
+  "outro": [
+   "PART 2",
+   "TOMORROW EVENING"
+  ],
+  "bpm": 122,
+  "key": 9,
+  "lines": [
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "boing",
+      0.15
+     ],
+     [
+      "boing",
+      0.5
+     ],
+     [
+      "splash",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Let go! Who are you?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "whoosh",
+      0.35
+     ],
+     [
+      "ding",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk2",
+      "I'm Bonk. But better!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "sad",
+      0.25
+     ],
+     [
+      "tada",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "I baked a cake."
+     ],
+     [
+      "bonk2",
+      "I baked a castle."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "thud",
+      0.3
+     ],
+     [
+      "whoosh",
+      0.55
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "I danced. Ouch."
+     ],
+     [
+      "bonk2",
+      "Watch this!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ],
+     [
+      "sad",
+      0.65
+     ]
+    ],
+    "segs": [
+     [
+      "grandma",
+      "This one is my favorite!"
+     ],
+     [
+      "bonk",
+      "Grandma?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "tada",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Best Bonk ever: Bonk!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.35,
+    "sfx": [
+     [
+      "whoosh",
+      0.35
+     ],
+     [
+      "thud",
+      0.7
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Out! One Bonk is enough!"
+     ]
+    ]
+   },
+   {
+    "pause": 1.5,
+    "sfx": [
+     [
+      "thud",
+      0.12
+     ],
+     [
+      "thud",
+      0.18
+     ],
+     [
+      "pop",
+      0.42
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Oh no."
+     ],
+     [
+      "bonk2",
+      "Hi! We're Bonk."
+     ]
+    ]
+   }
+  ]
+ }
+}

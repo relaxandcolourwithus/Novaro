@@ -1,0 +1,197 @@
+{
+ "wishes_de": {
+  "title": [
+   "WÜNSCH DIR",
+   "BLOSS NICHTS"
+  ],
+  "lang": "de",
+  "bpm": 124,
+  "key": 2,
+  "lines": [
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "thud",
+      0.2
+     ],
+     [
+      "thud",
+      0.5
+     ],
+     [
+      "thud",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Hilfe! Ich wollte nur ein bisschen Schnee!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "ding",
+      0.1
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Der Stern erfüllt jeden Wunsch!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "cheep",
+      0.3
+     ],
+     [
+      "cheep",
+      0.55
+     ],
+     [
+      "cheep",
+      0.8
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Pro wollte mehr Follower."
+     ],
+     [
+      "pro",
+      "Nicht solche!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "land",
+      0.3
+     ],
+     [
+      "land",
+      0.42
+     ],
+     [
+      "land",
+      0.54
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Der Bäcker wollte Kohle."
+     ],
+     [
+      "baker",
+      "Echt jetzt?"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "wind",
+      0.05
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Oma wollte hoch hinaus."
+     ],
+     [
+      "grandma",
+      "Tschüssi!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "sad",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Stern, mach das weg!"
+     ],
+     [
+      "kid",
+      "Wünsche sind alle."
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "pop",
+      0.25
+     ],
+     [
+      "pop",
+      0.4
+     ],
+     [
+      "pop",
+      0.55
+     ],
+     [
+      "ding",
+      0.75
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Kohle plus Schnee? Schneemänner!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.95,
+    "sfx": [
+     [
+      "tada",
+      0.05
+     ],
+     [
+      "ding",
+      0.4
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Frohes neues Jahr!"
+     ],
+     [
+      "kid",
+      "Noch ein Wunsch?"
+     ],
+     [
+      "bonk",
+      "Nein!"
+     ]
+    ]
+   }
+  ]
+ }
+}
