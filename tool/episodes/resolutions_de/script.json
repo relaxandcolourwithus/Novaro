@@ -1,0 +1,173 @@
+{
+ "resolutions_de": {
+  "title": [
+   "MEIN VORSATZ",
+   "IST ZU SCHNELL"
+  ],
+  "bpm": 128,
+  "key": 5,
+  "lang": "de",
+  "lines": [
+   {
+    "pause": 0.15,
+    "sfx": [
+     [
+      "whoosh",
+      0.05
+     ],
+     [
+      "whoosh",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Hilfe! Mein Laufband hat Turbo!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.2,
+    "sfx": [
+     [
+      "ding",
+      0.1
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Neues Jahr, neue Vorsätze!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "cluck",
+      0.3
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Pro wollte früher aufstehen."
+     ],
+     [
+      "pro",
+      "Es ist Mitternacht!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "sad",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Der Bäcker wollte teilen."
+     ],
+     [
+      "baker",
+      "Ein Krümel für alle!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.25,
+    "sfx": [
+     [
+      "whoosh",
+      0.1
+     ],
+     [
+      "whoosh",
+      0.55
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Oma wollte mehr Action."
+     ],
+     [
+      "grandma",
+      "Platz da!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ],
+     [
+      "fall",
+      0.45
+     ]
+    ],
+    "segs": [
+     [
+      "bonk",
+      "Und ich? Ich kann nicht mehr!"
+     ]
+    ]
+   },
+   {
+    "pause": 0.3,
+    "sfx": [
+     [
+      "splash",
+      0.06
+     ],
+     [
+      "tada",
+      0.5
+     ]
+    ],
+    "segs": [
+     [
+      "baker",
+      "Meine Torte!"
+     ],
+     [
+      "bonk",
+      "Jetzt hat jeder was!"
+     ]
+    ]
+   },
+   {
+    "pause": 1.1,
+    "sfx": [
+     [
+      "tick",
+      0.3
+     ],
+     [
+      "ding",
+      0.6
+     ]
+    ],
+    "segs": [
+     [
+      "mayor",
+      "Und wer hat's geschafft?"
+     ],
+     [
+      "hen",
+      "Ich. Ich wollte nix tun."
+     ]
+    ]
+   }
+  ]
+ }
+}

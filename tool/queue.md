@@ -18,6 +18,9 @@ Zeiten: morgens 7:40, mittags 12:40, abends 18:40 (immer Serie)
 | 2026-12-31 | 7:40 | videos/2026-12-31-1-runaway_chair.mp4 | Did you spot the chair? 🪑 #roblox #musicalchairs #funny #animation | gepostet |
 | 2026-12-31 | 12:40 | videos/2026-12-31-2-stuck_clock_de.mp4 | Silvester läuft komplett schief 🕛 Teil 3 vom Riesenfrosch kommt heute Abend! #roblox #silvester #lustig #animation | gepostet |
 | 2026-12-31 | 18:40 | videos/2026-12-31-3-red_button_3.mp4 | So THAT is what the button does 🐸 Part 3/3. New series: Part 1 tomorrow evening! #roblox #series #animation | gepostet |
-| 2027-01-01 | 7:40 | videos/2027-01-01-1-moving_house.mp4 | She did not spill a single drop 🍲 Would you ride along? #roblox #grandma #funny #animation | wartet auf Ja |
-| 2027-01-01 | 12:40 | videos/2027-01-01-2-wishes_de.mp4 | Was wünschst du dir für 2027? 🌟 Heute Abend startet die neue Serie mit zwei Bonks! #roblox #neujahr #wunsch #lustig #animation | wartet auf Ja |
-| 2027-01-01 | 18:40 | videos/2027-01-01-3-two_bonks_1.mp4 | This guy stole my face 😳 Part 1/3. Part 2 tomorrow evening! #roblox #series #funny #animation | wartet auf Ja |
+| 2027-01-01 | 7:40 | videos/2027-01-01-1-moving_house.mp4 | She did not spill a single drop 🍲 Would you ride along? #roblox #grandma #funny #animation | nicht gepostet (kein Ja am 1.1.), fertig, als Reserve frei |
+| 2027-01-01 | 12:40 | videos/2027-01-01-2-wishes_de.mp4 | Was wünschst du dir für 2027? 🌟 Heute Abend startet die neue Serie mit zwei Bonks! #roblox #neujahr #wunsch #lustig #animation | nicht gepostet (kein Ja am 1.1.), Neujahrsthema, danach kaum noch nutzbar |
+| 2027-01-01 | 18:40 | videos/2027-01-01-3-two_bonks_1.mp4 | This guy stole my face 😳 Part 1/3. Part 2 tomorrow evening! #roblox #series #funny #animation | nicht gepostet (kein Ja am 1.1.), verschoben auf 2027-01-02 |
+| 2027-01-02 | 7:40 | videos/2027-01-02-1-gift_machine.mp4 | Did you guess the right box? 🎁 #roblox #gift #grandma #funny #animation | wartet auf Ja |
+| 2027-01-02 | 12:40 | videos/2027-01-02-2-resolutions_de.mp4 | Welcher Vorsatz hält bei dir bis morgen? 😅 Heute Abend startet die neue Serie mit zwei Bonks! #roblox #vorsätze #neujahr #lustig #animation | wartet auf Ja |
+| 2027-01-02 | 18:40 | videos/2027-01-02-3-two_bonks_1.mp4 | This guy stole my face 😳 Part 1/3. Part 2 tomorrow evening! #roblox #series #funny #animation | wartet auf Ja |
